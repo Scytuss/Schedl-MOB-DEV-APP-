@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/profileActivity"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/sunbeam"
+    tools:context=".screens.profile.ProfileActivity">
+
+    <View
+        android:id="@+id/topBar"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:background="@color/olive"
+        android:layout_alignParentTop="true" />
+
+    <ImageButton
+        android:id="@+id/backButton"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_marginStart="15dp"
+        android:layout_marginTop="15dp"
+        android:background="@android:color/transparent"
+        android:src="@drawable/ic_back"
+        android:contentDescription="Back" />
+
+    <TextView
+        android:id="@+id/textviewTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="25dp"
+        android:text="SCHEDL"
+        android:textColor="@color/cream"
+        android:textSize="36dp"
+        android:textStyle="bold"
+        android:letterSpacing="0.05" />
+
+    <RelativeLayout
+        android:id="@+id/cardContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="15dp"
+        android:layout_below="@+id/topBar"
+        android:layout_marginTop="15dp"
+        android:background="@color/cream"
+        android:paddingHorizontal="15dp"
+        android:paddingVertical="20dp"
+        android:elevation="10dp">
+
+        <TextView
+            android:id="@+id/textviewProfile"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:text="My Profile"
+            android:textColor="@color/olive"
+            android:textSize="24dp"
+            android:textStyle="bold" />
+
+        <View
+            android:id="@+id/divider"
+            android:layout_width="50dp"
+            android:layout_height="2dp"
+            android:layout_below="@+id/textviewProfile"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="8dp"
+            android:background="@color/desertrock" />
+
+        <TextView
+            android:id="@+id/textviewUsernameLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/divider"
+            android:layout_marginTop="20dp"
+            android:text="Username"
+            android:textColor="@color/olive"
+            android:textSize="12dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/textviewUsername"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/textviewUsernameLabel"
+            android:layout_marginTop="5dp"
+            android:background="@color/porcelain"
+            android:padding="12dp"
+            android:text="Loading..."
+            android:textColor="@color/olive"
+            android:textSize="14dp" />
+
+        <TextView
+            android:id="@+id/textviewNameLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/textviewUsername"
+            android:layout_marginTop="15dp"
+            android:text="Full Name"
+            android:textColor="@color/olive"
+            android:textSize="12dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/textviewName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/textviewNameLabel"
+            android:layout_marginTop="5dp"
+            android:background="@color/porcelain"
+            android:padding="12dp"
+            android:text="Not set"
+            android:textColor="@color/olive"
+            android:textSize="14dp" />
+
+        <TextView
+            android:id="@+id/textviewEmailLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/textviewName"
+            android:layout_marginTop="15dp"
+            android:text="Email"
+            android:textColor="@color/olive"
+            android:textSize="12dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/textviewEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/textviewEmailLabel"
+            android:layout_marginTop="5dp"
+            android:background="@color/porcelain"
+            android:padding="12dp"
+            android:text="Not set"
+            android:textColor="@color/olive"
+            android:textSize="14dp" />
+
+        <TextView
+            android:id="@+id/textviewBirthdayLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/textviewEmail"
+            android:layout_marginTop="15dp"
+            android:text="Birthday"
+            android:textColor="@color/olive"
+            android:textSize="12dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/textviewBirthday"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/textviewBirthdayLabel"
+            android:layout_marginTop="5dp"
+            android:background="@color/porcelain"
+            android:padding="12dp"
+            android:text="Not set"
+            android:textColor="@color/olive"
+            android:textSize="14dp" />
+
+        <Button
+            android:id="@+id/buttonEditProfile"
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:layout_below="@+id/textviewBirthday"
+            android:layout_marginTop="20dp"
+            android:background="@color/olive"
+            android:text="Edit Profile"
+            android:textAllCaps="false"
+            android:textColor="@color/cream"
+            android:textSize="16dp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonBack"
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:layout_below="@+id/buttonEditProfile"
+            android:layout_marginTop="10dp"
+            android:background="@color/desertrock"
+            android:text="Back to Dashboard"
+            android:textAllCaps="false"
+            android:textColor="@color/cream"
+            android:textSize="14dp"
+            android:textStyle="bold" />
+
+    </RelativeLayout>
+
+</RelativeLayout>

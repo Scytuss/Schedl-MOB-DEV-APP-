@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="olive">#556B2F</color>
+    <color name="cream">#FFF8DC</color>
+    <color name="porcelain">#F4F1EA</color>
+    <color name="darkbrown">#5C4033</color>
+    <color name="lightbrown">#8B7355</color>
+
+    <color name="skyblue">#BDE0FE</color>
+    <color name="dirtywhite">#FFE9E6</color>
+    <color name="sunbeam">#F3D8B8</color>
+    <color name="desertrock">#A48D78</color>
+</resources>
